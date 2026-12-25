@@ -1,0 +1,6 @@
+    <ul>
+      {% for item in news_items %}
+        <li><a href="/news/{{ item.id }}/">{{ item.title }}</a></li>
+      {% endfor %}
+    </ul>
+    
